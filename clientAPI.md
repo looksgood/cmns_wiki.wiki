@@ -11,7 +11,7 @@
 
 进入“控制台”，左侧栏中中打开应用配置并创建应用，按要求填写应用信息，如下图，创建应用后请等待工作人员审核，审核通过后继续。
 
-![](1.png)
+![](https://github.com/looksgood/cmns_wiki/blob/master/resource/1.png)
 
 注：
 
@@ -22,7 +22,7 @@
 
 进入[应用管理](http://open.yunos.com/app/list)页，点击“查看”，如图：
 
-![](2.png)
+![](https://github.com/looksgood/cmns_wiki/blob/master/resource/2.png)
 
 可以看到应用的appKey，SDK的接入需要此appKey。
 
@@ -30,9 +30,9 @@
 
 1.  点击左侧列表”客户端SDK下载“，在右侧会显示目前已经上传的SDK，然后“点击下载”，在下载的文件里面，找到res/drawable/yw_1222.jpg，这就是安全图片，如下图：
 
-![](3.png)
+![](https://github.com/looksgood/cmns_wiki/blob/master/resource/3.png)
 
-![](4.png)
+![](https://github.com/looksgood/cmns_wiki/blob/master/resource/4.png)
 
 ## SDK引入
 
